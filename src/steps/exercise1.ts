@@ -28,20 +28,20 @@ When(
   ): Promise<void> {
     const page = getPage(this);
     const loginPage = createLoginPage(page);
-    // TODO: Implement the field filling logic.
+    throw new Error('Not implemented');
   },
 );
 
 When(
   'the user clicks the login button',
   async function (this: ITestController): Promise<void> {
-    // TODO: Implement this step.
+    throw new Error('Not implemented');
   },
 );
 
 Then(
   'the user should be redirected to the home page',
   async function (this: ITestController): Promise<void> {
-    // TODO: Implement this step.
+    throw new Error('Not implemented');
   },
 );

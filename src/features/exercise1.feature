@@ -1,4 +1,4 @@
-Feature: Exercise 4
+Feature: Exercise 1
 
 # The goal of the fourth exercise is to implement some e2e tests cases, using playwright and cucumber.
 # Before starting this part make sure you red the README.md sections about e2e testing and test writing.
@@ -10,9 +10,9 @@ Feature: Exercise 4
   Background:
     Given the website is loaded
 
-# Task 8.a:  Implement the steps for this scenario to run.
+# Task 1.a:  Implement the steps for this scenario to run.
 
-# Task 8.b: Modify this test and the steps to be used for the login of both standard and locked out user (all credentials can be found o the website login page).
+# Task 1.b: Modify this test and the steps to be used for the login of both standard and locked out user (all credentials can be found o the website login page).
 # Hint: Look for Scenario Outline in the cucumber documentation.
   Scenario: a valid user logs in
     When the user fills the username field with "standard_user"
@@ -20,9 +20,9 @@ Feature: Exercise 4
     And the user clicks the login button
     Then the user should be redirected to the home page
 
-# Task 9: Implement a new test case in which:
+# Task 2: Implement a new test case in which:
 # - The user logs in (should be a single prerequisite step)
 # - Add an item to their cart
 # - The remove from cart button is displayed
 
-# Task 10: Implement a new test case to check all the buying behavior from the login of the user to the confirmation of the order.
+# Task 3: Implement a new test case to check all the buying behavior from the login of the user to the confirmation of the order.

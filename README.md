@@ -74,19 +74,21 @@ To check if you can launch the different exercises you can run the following com
 yarn ex1
 ```
 
-It should run vitest on the file `exercise1.ts` whit some test failing and some succeeding.
+It should briefly open a **chromium** window and in the terminal you should have the information about 1 test failing.
 
-```bash
-yarn ex4
-```
-
-It should briefly open a **chromium** window and in the terminal you should have the information about 1 test passing.
-
-⚠️ If you don't have the same playwright version as the one of the project, you'll be asked to install it with the command:
+⚠️ If you don't have the same playwright version as the one of the project, you'll be asked to install it with the command. Not having playwright installed could also prevent cucumber to launch:
 
 ```bash
 yarn playwright install
 ```
+
+and
+
+```bash
+yarn ex2
+```
+
+It should run vitest on the file `exercise2.ts` whit some test failing and some succeeding.
 
 ### Recommended extensions
 
@@ -108,7 +110,7 @@ This test is not only there to see if you can complete all the asked tasks but a
 
 ## Test structure
 
-As said above, the test is divided into two parts: the first focusing on typescript and the second on e2e testing. The way to run the exercises result is also different for each part. All the commands can be found in `package.json` file.
+As said above, the test is divided into two parts: the first focusing on e2e testing and the second on typescript. The way to run the exercises result is also different for each part. All the commands can be found in `package.json` file.
 
 ### Typescript exercises
 
@@ -128,7 +130,6 @@ The typescript exercises are divided into three files and ran with `vitest`.
 Each file can be ran separately with the commands:
 
 ```bash
-yarn ex1
 yarn ex2
 yarn ex3
 ```
@@ -136,19 +137,19 @@ yarn ex3
 They all also can be ran at the same time with the command:
 
 ```bash
-yarn ex:all
+yarn ex:ts:all
 ```
 
 To check the eslint error and warning in your exercises you can use the command:
 
 ```bash
-yarn ex:eslint
+yarn ex:ts:eslint
 ```
 
 And finally they can be ran in `watch mode` (which will reran all tests after every file modification) with the command:
 
 ```bash
-yarn ex:watch
+yarn ex:ts:watch
 ```
 
 ### E2E exercise
@@ -172,14 +173,14 @@ yarn build:eslint
 Then you can launch the tests with the command:
 
 ```bash
-yarn ex4
+yarn ex1
 ```
 
 This will launch every test of the fourth exercise.
 
 #### How to do this exercise
 
-The fourth exercise will ask you to write e2e test cases. To do so, you'll have to **write** the test cases in **proper english** in the [exercise4.feature](./src/features/exercise4.feature) file and then implement the steps into the [exercise4.ts](./src/steps/exercise4.ts) file.
+The fourth exercise will ask you to write e2e test cases. To do so, you'll have to **write** the test cases in **proper english** in the [exercise1.feature](./src/features/exercise1.feature) file and then implement the steps into the [exercise1.ts](./src/steps/exercise1.ts) file.
 
 #### Useful documentation
 
