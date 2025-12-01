@@ -137,7 +137,7 @@ yarn ex3
 They all also can be ran at the same time with the command:
 
 ```bash
-yarn ex:ts:all
+yarn ex:ts
 ```
 
 To check the eslint error and warning in your exercises you can use the command:
